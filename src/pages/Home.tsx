@@ -4,7 +4,6 @@ import CityDataSection from '../components/home/CityDataSection';
 import ServicesSection from '../components/home/ServicesSection';
 import CityLeadershipSection from '../components/home/CityLeadershipSection';
 import CityHistorySection from '../components/home/CityHistorySection';
-import BarangayMapSection from '../components/home/BarangayMapSection';
 import MissionVisionSection from '../components/home/MissionVisionSection';
 import Sources from '../components/layout/Sources';
 import SEO from '../components/SEO';
@@ -19,12 +18,11 @@ const Home: React.FC = () => {
       />
       <main className="flex-grow">
         <Hero />
-        <CityDataSection />
         <PopularStartingPoints />
+        <CityDataSection />
         <ServicesSection />
         <CityLeadershipSection />
         <CityHistorySection />
-        <BarangayMapSection />
         <MissionVisionSection />
         <Sources />
       </main>
