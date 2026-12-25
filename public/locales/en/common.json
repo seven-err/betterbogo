@@ -29,6 +29,7 @@
     "legislative": "8th Sangguniang Panlungsod",
     "transparency-documents": "Transparency Documents",
     "city-data": "Statistics",
+    "news": "News",
     "contact": "Contact",
     "search": "Search"
   },
@@ -273,8 +274,24 @@
       "betterGov": "BetterGov.ph"
     }
   },
+  "news": {
+    "eyebrow": "Official updates",
+    "title": "What the city is posting right now.",
+    "intro": "News, advisories and announcements, straight from the official City Government of Bogo Facebook Page.",
+    "feedLabel": "Live from Facebook",
+    "feedTitle": "City Government of Bogo on Facebook",
+    "feedNote": "Posts load directly from Facebook. BetterBogo does not edit or store them.",
+    "pluginTitle": "Facebook timeline of the City Government of Bogo",
+    "openFacebook": "Open the Facebook Page",
+    "pageNotLoading": "The feed does not load? Open the page directly on Facebook:",
+    "followLabel": "Follow the city",
+    "followTitle": "Where the city posts",
+    "followNote": "The Facebook Page is the official channel for city announcements. If the feed is blocked in your browser, open the Page in the Facebook app.",
+    "website": "Official city website"
+  },
   "navbar": {
     "home": "Home",
+    "news": "News",
     "government": "Government",
     "facilities": "Facilities",
     "services": "Services",

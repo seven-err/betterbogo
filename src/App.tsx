@@ -4,6 +4,7 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import Home from './pages/Home';
 import CityData from './pages/CityData';
+import News from './pages/News';
 import Contact from './pages/Contact';
 import ScrollToTop from './components/ui/ScrollToTop';
 import ChatbotLauncher from './components/layout/ChatbotLauncher';
@@ -34,6 +35,7 @@ function App() {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/city-data" element={<CityData />} />
+              <Route path="/news" element={<News />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/services/charter" element={<Charter />} />
               <Route path="/services/:category" element={<Services />} />
