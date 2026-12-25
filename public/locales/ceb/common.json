@@ -29,6 +29,7 @@
     "legislative": "Ika-8 nga Sangguniang Panlungsod",
     "transparency-documents": "Mga Dokumento sa Transparency",
     "city-data": "Estadistika",
+    "news": "Balita",
     "contact": "Kontaka Kami",
     "search": "Pangitaa"
   },
@@ -274,8 +275,24 @@
       "betterGov": "BetterGov.ph"
     }
   },
+  "news": {
+    "eyebrow": "Mga opisyal nga update",
+    "title": "Ang pinakabag-o nga balita gikan sa lungsod.",
+    "intro": "Mga balita, pahibalo ug anunsyo, direkta gikan sa opisyal nga Facebook Page sa Dakbayan sa Bogo.",
+    "feedLabel": "Live gikan sa Facebook",
+    "feedTitle": "Dakbayan sa Bogo sa Facebook",
+    "feedNote": "Ang mga post mo-load direkta gikan sa Facebook. Wala kini gi-edit o gitipigan sa BetterBogo.",
+    "pluginTitle": "Facebook timeline sa Dakbayan sa Bogo",
+    "openFacebook": "Ablihi ang Facebook Page",
+    "pageNotLoading": "Wala mo-load ang feed? Ablihi ang page direkta sa Facebook:",
+    "followLabel": "Sunda ang lungsod",
+    "followTitle": "Asa mag-post ang lungsod",
+    "followNote": "Ang Facebook Page ang opisyal nga channel sa mga pahibalo sa lungsod. Kung na-block ang feed sa imong browser, ablihi ang Page sa Facebook app.",
+    "website": "Opisyal nga website sa lungsod"
+  },
   "navbar": {
     "home": "Sinugdanan",
+    "news": "Balita",
     "government": "Kagamhanan",
     "facilities": "Pasilidad",
     "services": "Mga Serbisyo",

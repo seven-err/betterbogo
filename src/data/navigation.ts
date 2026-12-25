@@ -1,4 +1,4 @@
-import type { NavigationItem } from '../types';
+import { type NavigationItem } from '../types';
 import { serviceCategories as servicesData } from './yamlLoader';
 
 interface Subcategory {
@@ -14,6 +14,7 @@ interface Category {
 
 export const mainNavigation: NavigationItem[] = [
   { label: 'Home', labelKey: 'navbar.home', href: '/' },
+  { label: 'News', labelKey: 'navbar.news', href: '/news' },
   {
     label: 'Services',
     labelKey: 'navbar.services',
