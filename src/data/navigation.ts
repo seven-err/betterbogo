@@ -1,4 +1,4 @@
-import type { NavigationItem } from '../types';
+import { type NavigationItem } from '../types';
 import { serviceCategories as servicesData } from './yamlLoader';
 
 interface Subcategory {
